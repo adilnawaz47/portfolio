@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, monospace;
+  --color-term-bg: #0a0a0a;
+  --color-term-fg: #e5e5e5;
+  --color-term-green: #22c55e;
+  --color-term-blue: #3b82f6;
+  --color-term-yellow: #eab308;
+  --color-term-red: #ef4444;
+  --color-term-cyan: #06b6d4;
+}
+
+body {
+  background-color: var(--color-term-bg);
+  color: var(--color-term-fg);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-term-green);
+  color: var(--color-term-bg);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-term-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-term-green);
+}
